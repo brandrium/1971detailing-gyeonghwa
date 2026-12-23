@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://1971detailing-gyeonghwa.brandrium.kr/sitemap.xml
+
+#DaumWebMasterTool:a9e78914e0e5a87828d5bcf0eb299a8e4d5bb8399c606a5c78674c051e61b694:+ycxTMckyLE/oPolAslP4Q==
