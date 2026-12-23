@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://1971detailing-gyeonghwa.brandrium.kr/sitemap.xml
